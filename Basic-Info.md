@@ -49,7 +49,7 @@
 # Sensors
 ## device 1: sensor00fn11
 * input: /dev/input/event3
-* type: touchpad?!
+* type: Synaptics touchpad with T1320A Synaptics controller
 
 ## device 2: twl6030_pwrbutton
 * input: /dev/input/event0
@@ -61,8 +61,7 @@
 ## device 4: Notle Headset Jack
 * input: /dev/input/event4
 
-## device 5: ltr506_ps
-* input: /dev/input/event2
-
-## device 6: ltr506_als
-* input: /dev/input/event1
+## device 5 & 6: ltr506_ps & ltr506_als
+* input dev5: /dev/input/event2
+* input dev6: /dev/input/event1
+* type: Proximity/ambient light  sensor (LiteON LTR-506ALS)
