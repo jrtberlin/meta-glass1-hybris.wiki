@@ -65,3 +65,7 @@
 * input dev5: /dev/input/event2
 * input dev6: /dev/input/event1
 * type: Proximity/ambient light  sensor (LiteON LTR-506ALS)
+
+## InvenSense MPU-9150, Gyro + Accelerometer + Compass
+* MPU-6050: 3-axis gyroscope, 3-axis accelerometer + Digital Motion Processor (DMP)
+* AK8975: 3-axis digital compass
